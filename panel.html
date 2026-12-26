@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unblocked</title>
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<header><span id="face"></span><div><h1 id="head" tabindex="-1">Checking this page...</h1><p id="sub"></p></div></header>
+<p id="moved" class="note" role="status" hidden></p>
+<main id="main" hidden>
+  <fieldset class="seg" id="view"><legend class="sr">Show</legend>
+    <label><input type="radio" name="view" value="list" checked><span>Problems</span></label>
+    <label><input type="radio" name="view" value="feel"><span>Try it yourself</span></label>
+  </fieldset>
+  <section id="list">
+    <div id="tools">
+      <fieldset class="seg" id="roles"><legend>Explain it to a</legend>
+        <label><input type="radio" name="role" value="m" checked><span>Manager</span></label>
+        <label><input type="radio" name="role" value="d"><span>Designer</span></label>
+        <label><input type="radio" name="role" value="v"><span>Developer</span></label>
+      </fieldset>
+    </div>
+    <div id="out"></div>
+    <div class="win"><h2 class="bar">Check these by hand</h2><div class="pane">
+      <p>A scan can't catch everything. Do these three yourself:</p>
+      <ol><li>Put your mouse away and use only Tab and Enter. Can you finish the main task?</li><li>Can you always see where you are when you press Tab?</li><li>Do the picture descriptions make sense, or are they just there?</li></ol>
+      <p id="maybe"></p></div></div>
+  </section>
+  <section id="feel" hidden>
+    <div class="win"><h2 class="bar">Try it yourself</h2><div class="pane">
+      <p>Pick one, then try to do something on the page. These give you a rough idea, not the real experience of a disability.</p>
+      <div id="feels"></div><p id="feelnote" role="status"></p></div></div>
+  </section>
+</main>
+<footer><button class="btn main" id="again">Check again</button><button class="btn" id="copy" hidden>Copy report</button></footer>
+<script src="rules.js"></script><script src="page.js"></script><script src="panel.js"></script>
+</body>
+</html>
